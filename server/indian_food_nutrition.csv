@@ -1,0 +1,106 @@
+food,calories,protein,carbs,fat
+dosa,168,4,30,3
+idli,58,2,12,0
+vada,150,3,18,7
+samosa,262,4,31,17
+poha,180,4,30,5
+upma,192,5,32,4
+biryani,290,9,35,10
+pulao,220,6,34,6
+rice,130,2,28,0
+brown rice,112,2,23,1
+fried rice,250,5,40,6
+jeera rice,180,4,30,3
+chapati,104,3,18,2
+roti,120,3,20,1
+naan,262,9,45,4
+paratha,260,5,28,12
+aloo paratha,280,6,32,10
+paneer paratha,300,10,28,12
+dal,116,9,20,1
+dal tadka,150,8,18,4
+rajma,127,9,22,1
+chole,164,8,27,2
+kadhi,140,5,15,6
+sambar,80,4,12,2
+rasam,45,2,6,1
+paneer,265,18,6,20
+palak paneer,220,14,10,14
+paneer butter masala,320,12,14,24
+shahi paneer,340,11,12,26
+butter chicken,350,25,8,24
+chicken curry,240,26,6,12
+chicken biryani,290,16,28,10
+tandoori chicken,210,30,2,8
+egg curry,180,12,6,10
+boiled egg,155,13,1,11
+omelette,154,10,2,11
+scrambled egg,148,9,2,10
+milk,42,3,5,1
+curd,98,3,4,4
+yogurt,61,3,5,3
+lassi,120,4,16,4
+buttermilk,40,2,4,1
+banana,89,1,23,0
+apple,52,0,14,0
+orange,47,1,12,0
+mango,60,1,15,0
+papaya,43,1,11,0
+grapes,69,1,18,0
+watermelon,30,1,8,0
+pineapple,50,1,13,0
+guava,68,3,14,1
+pomegranate,83,2,19,1
+oats,389,17,66,7
+cornflakes,357,8,84,0
+bread,265,9,49,3
+brown bread,247,12,41,4
+jam,250,0,65,0
+peanut butter,588,25,20,50
+almonds,579,21,22,50
+cashews,553,18,30,44
+walnuts,654,15,14,65
+raisins,299,3,79,0
+dates,282,2,75,0
+tea,2,0,0,0
+coffee,2,0,0,0
+milk tea,45,1,6,1
+cold coffee,120,3,16,4
+juice,45,0,11,0
+coconut water,19,1,4,0
+pizza,266,11,33,10
+burger,295,17,30,12
+fries,312,3,41,15
+pasta,131,5,25,1
+noodles,138,4,25,2
+maggi,385,8,52,14
+sandwich,250,9,28,9
+salad,50,2,10,1
+vegetable soup,70,3,10,2
+tomato soup,40,1,8,1
+mushroom soup,60,2,9,2
+ice cream,207,4,24,11
+gulab jamun,150,2,25,5
+rasgulla,120,2,24,1
+jalebi,380,2,85,5
+laddu,410,8,52,18
+kheer,180,5,26,5
+halwa,320,4,45,10
+barfi,420,6,45,18
+pani puri,180,3,28,6
+bhel puri,150,4,25,4
+sev puri,190,4,30,5
+dhokla,160,6,22,3
+thepla,180,5,26,4
+khichdi,140,5,22,2
+pongal,180,5,28,4
+medu vada,170,4,20,8
+appam,120,3,22,1
+uttapam,180,5,30,3
+misal pav,290,8,35,10
+pav bhaji,320,7,38,12
+chole bhature,420,12,50,18
+rajma chawal,300,10,42,5
+aloo sabzi,120,2,18,4
+bhindi fry,110,3,14,5
+cauliflower curry,90,3,10,4
